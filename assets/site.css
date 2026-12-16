@@ -353,3 +353,8 @@ textarea { min-height: 140px; resize: vertical; }
 .bp-stamp small { display: block; font-size: 10px; letter-spacing: .06em; text-align: center; }
 .build > div { min-width: 0; }
 .bp-face small { display: block; font: 700 8.5px var(--mono); letter-spacing: .08em; color: rgb(227 236 247 / .6); margin: -2px 0 3px; }
+.bp-band { background: var(--navy); color: var(--on-navy); padding-block: 72px; margin-bottom: 72px; }
+.bp-band .wrap { display: grid; grid-template-columns: 1fr 600px; gap: 56px; align-items: center; }
+.bp-band h2 { color: #fff; font-size: clamp(30px, 4vw, 44px); margin: 12px 0 16px; }
+.bp-band .eyebrow, .bp-band .slash { color: var(--sky); }
+@media (max-width: 960px) { .bp-band .wrap { grid-template-columns: 1fr; } }
